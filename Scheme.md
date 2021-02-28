@@ -1,3 +1,3 @@
 # Схема проекта
 
-![https://ibb.co/WpvgPyHhttps://ibb.co/HhHjtWX](https://ibb.co/WpvgPyHhttps://ibb.co/HhHjtWX)
+![https://i.ibb.co/0sGxCgQ/Scheme.png](https://i.ibb.co/0sGxCgQ/Scheme.png)
